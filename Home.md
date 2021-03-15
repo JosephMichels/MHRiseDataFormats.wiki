@@ -20,7 +20,9 @@ Next comes a table of size Element Count * 8.
 
 I am guessing that each element in this table is hash of the name of the datatype that is serialized, as such it might be the same as the murmur3 hash (2 32 bit hashes of lower and upper case) that filenames use. Either way, all of them in the table are usually the exact same, until the last 2. The second to last one is different and then the table ends with an entry of all zeros. After that table, next will be the data for the first element, associated with the first entry in the previous table.
 
-Datatypes that appear in these files. I don't know the actual datatype name, but based on the filename, it can be figured out what the file likely contains.
+### Datatypes
+
+Here are some datatypes that appear in these files. I don't know the actual datatype name, but based on the filename, it can be figured out what the file likely contains.
 
 ItemData [Hash = 0xF7616BEE3AE87120]
 
