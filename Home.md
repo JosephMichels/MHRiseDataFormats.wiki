@@ -24,6 +24,6 @@ I am guessing that each element in this table is hash of the name of the datatyp
 
 Here are some datatypes that appear in these files. I don't know the actual datatype name, but based on the filename, it can be figured out what the file likely contains.
 
-ItemData [Hash = 0xF7616BEE3AE87120]
+[ItemData](https://github.com/JosephMichels/MHRiseDataFormats/wiki/ItemData) [Hash = 0xF7616BEE3AE87120]
 
 
